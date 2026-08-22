@@ -943,8 +943,11 @@ export function SiteFooter() {
         borderTop: '1px solid rgba(243,243,240,0.06)',
         padding: '18px 40px', textAlign: 'center',
       }}>
-        <span style={{ fontFamily: MONO, fontSize: '10.5px', letterSpacing: '0.12em', color: 'rgba(243,243,240,0.38)' }}>
-          designed and deloped by AGHIGHI I.T Group PVT . Ltd
+        <span style={{ fontFamily: MONO, fontSize: '11px', letterSpacing: '0.12em', color: 'rgba(243,243,240,0.5)' }}>
+          designed and deloped by{' '}
+          <span style={{ color: '#FFCC00', fontWeight: 700 }}>
+            AGHIGHI I.T Group PVT . Ltd
+          </span>
         </span>
       </div>
     </footer>
