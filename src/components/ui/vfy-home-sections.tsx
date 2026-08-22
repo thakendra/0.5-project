@@ -10,11 +10,11 @@ const C = {
   cream:       '#0E0F14',
   cream2:      '#15171E',
   paper:       '#0A0B0F',
-  saffron:     '#FFC000',
-  saffronBright: '#FFC000',   // sacred gold — accents on dark/light
-  terra:       '#FFC000',     // heritage crimson — emphasis & action
-  gold:        '#FFC000',     // deep gold — fine rules & labels
-  goldBright:  '#FFC000',
+  saffron:     '#FFCC00',
+  saffronBright: '#FFCC00',   // sacred gold — accents on dark/light
+  terra:       '#FFCC00',     // heritage crimson — emphasis & action
+  gold:        '#FFCC00',     // deep gold — fine rules & labels
+  goldBright:  '#FFCC00',
   navy:        '#0A0B0F',     // deep navy — dark sections
   line:        'rgba(255,255,255,0.14)',
   lineS:       'rgba(255,255,255,0.08)',
@@ -207,7 +207,7 @@ export function MarqueeStrip() {
   const items = [...words, ...words];
   return (
     <div aria-hidden="true" style={{
-      background: '#FFC000', overflow: 'hidden',
+      background: '#FFCC00', overflow: 'hidden',
       borderTop: '1px solid #0A0B0F', borderBottom: '1px solid #0A0B0F',
     }}>
       <div className="vfy-marquee-track" style={{
@@ -865,12 +865,12 @@ export function SiteFooter() {
           <button onClick={() => navigate('/')}
             style={{ background: 'none', border: 'none', cursor: 'pointer', padding: 0, marginBottom: '18px', display: 'flex', alignItems: 'center', gap: '10px' }}>
             <span style={{
-              width: '28px', height: '28px', borderRadius: '50%', background: '#FFC000',
+              width: '28px', height: '28px', borderRadius: '50%', background: '#FFCC00',
               display: 'flex', alignItems: 'center', justifyContent: 'center',
               fontFamily: SERIF, fontWeight: 800, fontSize: '12px', color: '#0A0B0F',
             }}>½</span>
             <span style={{ fontFamily: SERIF, fontWeight: 700, fontSize: '16px', color: '#F3F3F0' }}>
-              0.5<span style={{ color: '#FFC000' }}>%</span> Campaign
+              0.5<span style={{ color: '#FFCC00' }}>%</span> Campaign
             </span>
           </button>
           <p style={{ fontFamily: SERIF, fontSize: '19px', fontStyle: 'italic', fontWeight: 400, color: 'rgba(243,243,240,0.85)', lineHeight: 1.45, margin: '0 0 14px' }}>
@@ -914,7 +914,7 @@ export function SiteFooter() {
           <button onClick={() => navigate('/booking')}
             style={{
               fontFamily: MONO, fontSize: '10px', letterSpacing: '0.2em', textTransform: 'uppercase',
-              background: '#FFC000', color: C.cream, border: 'none', borderRadius: '2px',
+              background: '#FFCC00', color: C.cream, border: 'none', borderRadius: '2px',
               padding: '12px 26px', cursor: 'pointer', transition: 'opacity .2s',
             }}
             onMouseEnter={e => { (e.currentTarget as HTMLElement).style.opacity = '0.85'; }}
@@ -944,17 +944,7 @@ export function SiteFooter() {
         padding: '18px 40px', textAlign: 'center',
       }}>
         <span style={{ fontFamily: MONO, fontSize: '10.5px', letterSpacing: '0.12em', color: 'rgba(243,243,240,0.38)' }}>
-          Developed &amp; designed by{' '}
-          <a
-            href="https://thakendra.cloud"
-            target="_blank"
-            rel="noopener noreferrer"
-            style={{ color: '#FFC000', textDecoration: 'none', fontWeight: 700, transition: 'opacity .2s' }}
-            onMouseEnter={e => { (e.currentTarget as HTMLElement).style.opacity = '0.7'; }}
-            onMouseLeave={e => { (e.currentTarget as HTMLElement).style.opacity = '1'; }}
-          >
-            Thakendra Khadka &amp; his team
-          </a>
+          designed and deloped by AGHIGHI I.T Group PVT . Ltd
         </span>
       </div>
     </footer>

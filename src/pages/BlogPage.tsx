@@ -7,7 +7,7 @@ import { BLOG_POSTS, type BlogPost } from '@/data/blogPosts';
 const C = {
   ink: '#F3F3F0', inkSoft: '#9498A4', inkFaint: '#5C606C',
   cream: '#0E0F14', cream2: '#15171E', paper: '#0A0B0F',
-  saffron: '#FFC000', terra: '#FFC000', lineS: 'rgba(255,255,255,0.08)',
+  saffron: '#FFCC00', terra: '#FFCC00', lineS: 'rgba(255,255,255,0.08)',
 };
 const SERIF = "'Bricolage Grotesque', system-ui, sans-serif";
 const MUKTA = "'Space Grotesk', system-ui, sans-serif";

@@ -10,8 +10,8 @@ const C = {
   ink:      '#F3F3F0',
   inkSoft:  '#9498A4',
   inkFaint: '#5C606C',
-  terra:    '#FFC000',
-  saffron:  '#FFC000',
+  terra:    '#FFCC00',
+  saffron:  '#FFCC00',
   line:     'rgba(255,255,255,0.10)',
   lineSoft: 'rgba(255,255,255,0.06)',
 };

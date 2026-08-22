@@ -44,7 +44,7 @@ function PageLoader() {
       <div style={{ textAlign: 'center' }}>
         <div style={{
           width: '34px', height: '34px', margin: '0 auto 16px',
-          border: '2px solid rgba(255,255,255,0.10)', borderTopColor: '#FFC000',
+          border: '2px solid rgba(255,255,255,0.10)', borderTopColor: '#FFCC00',
           borderRadius: '50%', animation: 'vfy-spin 0.8s linear infinite',
         }} />
         <div style={{
